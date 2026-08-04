@@ -36,6 +36,15 @@ subnets = {
     address_prefixes = ["10.0.2.0/24"]
 
   }
+
+    subnet3 = {
+
+    subnet_name      = "rudra-prod-backend-subnet9211"
+    rg_name          = "rudra-prod-rg"
+    vnet_name        = "rudra-prod-vnet"
+    address_prefixes = ["10.0.3.0/24"]
+
+  }
 }
 
 pips = {
