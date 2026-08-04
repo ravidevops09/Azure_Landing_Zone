@@ -1,0 +1,39 @@
+title = "Custom Secrets Detection Rules"
+
+# Rule 1: Detect Hardcoded Passwords/Secrets in tfvars and tf files
+[[rules]]
+id = "custom-tfvars-secrets"
+description = "Detect hardcoded passwords or secrets in terraform files"
+regex = '''(?i)(password|passwd|secret|admin_password|admin_username|client_secret)\s*=\s*["']([^"']+)["']'''
+keywords = [
+    "password",
+    "passwd",
+    "secret",
+    "admin_password",
+    "client_secret"
+]
+
+# Rule 2: Generic High Entropy API Keys & Passwords
+[[rules]]
+id = "generic-api-key"
+description = "Detect generic secrets and API keys"
+regex = '''(?i)(api_key|access_token|secret_key)\s*=\s*["']([^"']+)["']'''
+keywords = [
+    "api_key",
+    "access_token",
+    "secret_key"
+]
+
+[[rules]]
+id = "admin-token"
+
+description = "Detect hardcoded admin token"
+
+regex = '''(?i)admin_token_money\s*=\s*".+"'''
+
+
+[allowlist]
+
+paths = [
+   '''provider.tf'''
+]
