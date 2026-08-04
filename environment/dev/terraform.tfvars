@@ -12,6 +12,11 @@ rgs = {
     rg_name  = "rudra-rg4"
     location = "eastus2"
   }
+
+        rg55 = {
+    rg_name  = "rudra-rg55"
+    location = "eastus2"
+  }
 }
 
 vnets = {
