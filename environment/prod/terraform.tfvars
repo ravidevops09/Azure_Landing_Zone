@@ -3,6 +3,11 @@ rgs = {
     rg_name  = "rudra-prod-rg"
     location = "westus2"
   }
+
+    rg2 = {
+    rg_name  = "rudra-prod-rg420"
+    location = "westus2"
+  }
 }
 
 vnets = {

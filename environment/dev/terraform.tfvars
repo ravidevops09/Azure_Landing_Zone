@@ -8,8 +8,8 @@ rgs = {
     rg_name  = "rudra-rg3"
     location = "eastus2"
   }
-      rg4 = {
-    rg_name  = "rudra-rg4"
+      rg420 = {
+    rg_name  = "rudra-rg420"
     location = "eastus2"
   }
 
