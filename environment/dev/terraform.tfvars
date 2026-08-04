@@ -20,8 +20,8 @@ rgs = {
 }
 
 vnets = {
-  vnet1 = {
-    vnet_name     = "rudra-vnet"
+  vnet22 = {
+    vnet_name     = "rudra-vnet22"
     location      = "eastus2"
     rg_name       = "rudra-rg"
     address_space = ["10.0.0.0/16"]
