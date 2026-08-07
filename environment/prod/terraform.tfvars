@@ -17,8 +17,8 @@ vnets = {
     rg_name       = "rudra-prod-rg"
     address_space = ["10.0.0.0/16"]
   }
-    vnet1 = {
-    vnet_name     = "rudra-prod-vnetbaba"
+    vnet2 = {
+    vnet_name     = "rudra-prod-vnetbaba22"
     location      = "westus2"
     rg_name       = "rudra-prod-rg"
     address_space = ["10.11.0.0/16"]
